@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata in this file."
+type: software
+title: "Finite Functional Drift: Research Code and Experimental Records"
+authors:
+  - family-names: "Jones"
+    given-names: "Jermaine"
+    affiliation: "Independent Researcher"
+abstract: >
+  Research code, experimental records, statistical analyses, and
+  reproducibility materials accompanying the study of finite functional
+  drift along locally insensitive directions in neural networks.
+keywords:
+  - neural networks
+  - finite functional drift
+  - calibration
+  - reproducibility
+  - machine learning
