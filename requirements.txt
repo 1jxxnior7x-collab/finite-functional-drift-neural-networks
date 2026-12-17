@@ -1,0 +1,10 @@
+# Core scientific computing
+numpy>=1.26
+pandas>=2.1
+
+# Data visualization
+matplotlib>=3.8
+
+# Machine learning
+torch>=2.2
+scikit-learn>=1.4
